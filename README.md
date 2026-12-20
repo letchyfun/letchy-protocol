@@ -14,6 +14,8 @@ This repository contains:
 
 The program has not been deployed or audited.
 
+Website: [letchy.fun](https://letchy.fun) · Contact: [dev@letchy.fun](mailto:dev@letchy.fun)
+
 ## Architecture
 
 ### Accounts
