@@ -1,0 +1,21 @@
+# Build outputs
+target
+dist
+*.rs.bk
+
+# Dependencies
+node_modules
+
+# Anchor / Solana
+.anchor
+test-ledger
+.surfpool
+
+# Keys and secrets
+*-keypair.json
+*.pem
+.env
+.env.*
+
+# OS
+.DS_Store
