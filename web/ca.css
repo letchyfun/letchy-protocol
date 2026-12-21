@@ -1,0 +1,43 @@
+/* ---------- $LETCHY contract address pill + X link ---------- */
+.cabar{display:inline-flex;align-items:center;max-width:100%;height:40px;padding:0 5px 0 13px;border:0;border-radius:9px;cursor:pointer;
+ font-family:var(--m);color:#D9DADE;background:linear-gradient(180deg,#141518,#0E0F11);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.06),inset 0 0 0 1px rgba(255,255,255,.045),0 0 0 1px #050607,0 2px 0 #040506;
+ transition:box-shadow .14s,transform .06s;-webkit-tap-highlight-color:transparent}
+.cabar:hover{box-shadow:inset 0 1px 0 rgba(255,170,110,.14),inset 0 0 0 1px rgba(255,98,20,.34),0 0 0 1px #050607,0 2px 0 #040506,0 0 18px -6px rgba(255,98,20,.5)}
+.cabar:active{transform:translateY(1px)}
+.cabar:focus-visible{outline:2px solid rgba(255,98,20,.7);outline-offset:2px}
+.cabar .tk{font-family:var(--g);font-weight:700;font-size:13px;letter-spacing:-0.01em;color:#FF7A33;white-space:nowrap}
+.cabar .sep{width:1px;height:18px;margin:0 12px;background:rgba(255,255,255,.1)}
+.cabar .cl{font-size:11px;font-weight:500;letter-spacing:.1em;color:#6E6F74;margin-right:9px}
+.cabar .cv{font-size:12.5px;letter-spacing:-0.01em;white-space:nowrap}
+.cabar .cs{display:none}
+.cabar .cc{margin-left:12px;width:30px;height:30px;border-radius:6px;display:inline-grid;place-items:center;color:#A9AAA5;flex:none;
+ background:linear-gradient(180deg,#232428,#1A1B1E);box-shadow:inset 0 1px 0 rgba(255,255,255,.07),0 0 0 1px #060708;transition:color .14s}
+.cabar .cc svg{width:14px;height:14px;display:block}
+.cabar .cc .ck{display:none}
+.cabar:hover .cc{color:#F2F1EC}
+.cabar.ok .cc{color:#FF7A33}
+.cabar.ok .cc .cp{display:none}
+.cabar.ok .cc .ck{display:block}
+.copy .cabar{margin-top:20px}
+.cawrap{max-width:1180px;margin:0 auto;padding:18px 24px 0;display:flex;justify-content:flex-end}
+.cawrap+.appmain{padding-top:16px}
+.xlnk{display:inline-flex;align-items:center;gap:7px}
+.xlnk svg{width:13px;height:13px;display:block;fill:currentColor}
+@media (max-width:600px){
+ .cabar .cf{display:none}
+ .cabar .cs{display:inline}
+ .cabar .tk{font-size:12.5px}
+ .cabar .sep{margin:0 9px}
+ .cabar .cv{font-size:12px}
+ .copy .cabar{display:flex;width:100%}
+ .copy .cabar .cc{margin-left:auto}
+ .cawrap{justify-content:stretch;padding-top:14px}
+ .cawrap .cabar{display:flex;width:100%}
+ .cawrap .cabar .cc{margin-left:auto}
+}
+/* phones: nav links are hidden, so the footer carries the X link. Stack the footer so every link fits. */
+@media (max-width:760px){
+ .foot{flex-direction:column;align-items:center;gap:14px;padding-left:18px;padding-right:18px;text-align:center}
+ .foot .footr{gap:22px;flex-wrap:wrap;justify-content:center}
+}

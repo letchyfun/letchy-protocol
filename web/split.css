@@ -1,0 +1,83 @@
+/* ---------- split hero: spec plate left, hardware unit right ---------- */
+.navin{max-width:1220px}
+.split{max-width:1220px;margin:0 auto;padding:0 24px;min-height:836px;display:grid;grid-template-columns:minmax(0,44fr) minmax(0,56fr);gap:56px;align-items:center}
+.split .piece{max-width:none;width:100%;margin:0;padding:18px 20px 20px}
+
+/* left spec plate */
+.copy{padding:8px 0 8px 4px}
+.mtag{display:inline-flex;align-items:center;gap:9px;font-family:var(--m);font-size:11.5px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;color:#8E8F94}
+.mtag i{width:7px;height:7px;border-radius:50%;background:var(--org2);box-shadow:0 0 8px 1px rgba(255,122,47,.75)}
+.copy h1{margin-top:22px;font-size:50px;line-height:1.02;font-weight:700;letter-spacing:-0.03em;color:#F2F1ED}
+.copy .lead{margin-top:18px;font-family:var(--m);font-size:14px;font-weight:400;letter-spacing:.005em;color:#A9AAA5;line-height:1.5}
+.pts{list-style:none;margin:36px 0 0;border-top:1px solid rgba(255,255,255,.08)}
+.pts li{display:grid;grid-template-columns:34px 168px 1fr;align-items:baseline;gap:12px;padding:15px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.pts .n{font-family:var(--m);font-size:12px;font-weight:500;color:var(--org2);letter-spacing:.06em}
+.pts b{font-family:var(--m);font-size:12.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;color:#E6E5E0}
+.pts .d{font-size:14px;color:#8E8F94;line-height:1.4}
+.copycta{display:flex;align-items:center;gap:14px;margin-top:36px}
+.copycta .cta{height:48px;padding:0 24px;font-size:15px}
+.keycap{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 22px;border-radius:8px;font-weight:600;font-size:15px;color:#E6E5E0;
+ background:linear-gradient(180deg,#2C2D32,#212226 70%,#1B1C1F);
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.1),inset 0 -1px 0 rgba(0,0,0,.6),0 0 0 1px #07080A,0 3px 0 #07080A,0 5px 8px -2px rgba(0,0,0,.7);transition:transform .06s,box-shadow .06s}
+.keycap:hover{background:linear-gradient(180deg,#313237,#25262A 70%,#1E1F22)}
+.keycap:active{transform:translateY(2px);box-shadow:inset 0 1px 3px rgba(0,0,0,.6),0 0 0 1px #07080A,0 1px 0 #07080A}
+
+/* right hardware unit, compact */
+.split .runes{gap:8px;padding-bottom:16px}
+.split .rune{height:54px;padding:0 11px;gap:4px}
+.split .rune b{font-size:13.5px}
+.split .rune .r2{font-size:11px;gap:6px}
+.split .rune.on::after{left:11px;right:11px}
+.split .oled.disp{margin-top:16px;padding:14px 18px 16px}
+.split .otop{padding-bottom:12px}
+.split .otk{font-size:16px}
+.split .omid.row2{display:grid;grid-template-columns:1fr 230px;gap:24px;align-items:end;padding:16px 0 2px}
+.split .omid .k{display:block}
+.split .omid .big{font-size:36px;margin-top:8px}
+.split .omid .at{margin-top:8px}
+.split .ohf{border-top:0;padding-top:0}
+.split .ohfh{margin-bottom:6px}
+.split .ohfv{display:flex;align-items:baseline;gap:8px;margin-bottom:10px}
+.split .ohfv b{font-size:20px}
+.split .leds{height:12px;gap:3px}
+.prow{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:18px;align-items:start}
+.split .inp{height:54px;padding:0 6px 0 16px}
+.split .inp input{font-size:22px}
+.split .pads{margin-top:10px;gap:7px}
+.split .pads button{height:32px}
+.fcol{display:flex;flex-direction:column;gap:12px}
+.split .slider{margin-top:6px;height:56px}
+.split .assetrow{display:flex;justify-content:space-between;align-items:center}
+.split .rock{height:38px}
+.split .rock button{min-width:70px;padding:0 10px;font-size:12px}
+.brow{display:grid;grid-template-columns:1fr 190px;gap:18px;align-items:stretch;margin-top:18px}
+.grid4{display:grid;grid-template-columns:1fr 1fr;border-radius:9px;background:#0E0F11;box-shadow:inset 0 2px 5px rgba(0,0,0,.7),inset 0 0 0 1px rgba(0,0,0,.6),0 1px 0 rgba(255,255,255,.05);overflow:hidden}
+.grid4 .cell{display:flex;flex-direction:column;justify-content:center;gap:5px;padding:10px 16px;min-height:54px}
+.grid4 .cell:nth-child(odd){border-right:1px solid rgba(255,255,255,.06)}
+.grid4 .cell:nth-child(-n+2){border-bottom:1px solid rgba(255,255,255,.06)}
+.grid4 .cell span{font-family:var(--m);font-size:10.5px;letter-spacing:.09em;text-transform:uppercase;color:#7E8086}
+.grid4 .cell b{font-family:var(--m);font-weight:500;font-size:14px;color:#F2F1ED;display:flex;gap:8px;align-items:baseline}
+.grid4 .cell b small{font-size:11.5px;color:#6E6F74;font-weight:400}
+.brow .cta{height:auto;min-height:108px;font-size:16px}
+@media (max-width:1080px){.split{grid-template-columns:1fr;min-height:0;padding-top:40px}.prow,.brow{grid-template-columns:1fr}}
+
+/* stacked panel interior */
+.split .prow{grid-template-columns:1fr;gap:18px}
+.split .collat .inp{height:56px}
+.split .pads button{height:34px}
+.fullrock{display:flex;justify-content:space-between;align-items:center;margin-top:16px}
+.split .slider{height:58px}
+.split .rune{padding:0 10px}
+.split .rune .r2{font-size:10.5px}
+.pts li{grid-template-columns:34px 1fr;row-gap:5px;padding:14px 0}
+.pts b{grid-column:2}
+.pts .d{grid-column:2;white-space:nowrap}
+
+/* 5 rune keys fit flush inside the chassis: equal columns, stacked price / 24h */
+@media (min-width:1081px){
+  .split .runes{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+  .split .rune{min-width:0;height:64px;padding:9px 9px 8px;gap:5px;justify-content:flex-start;overflow:hidden}
+  .split .rune b{font-size:12.5px;line-height:1.15;white-space:nowrap;letter-spacing:-0.015em}
+  .split .rune .r2{flex-direction:column;align-items:flex-start;justify-content:flex-start;gap:2px;font-size:10px;line-height:1.15;white-space:nowrap;min-width:0}
+  .split .rune.on::after{left:9px;right:9px}
+}

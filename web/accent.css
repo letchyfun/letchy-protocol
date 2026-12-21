@@ -1,0 +1,56 @@
+/* ---------- Letchy burnt-orange accent (matches the orange PFP) ---------- */
+:root{--org:#FF6214;--org2:#FF6A1A;--amber:#FF7A33}
+
+/* brand mark top bar */
+.brand svg rect[fill="#F97316"],.brand svg rect[fill="#f97316"]{fill:#FF6214}
+
+/* primary CTAs: richer burnt orange with a warm rim */
+.cta{color:#fff;background:linear-gradient(180deg,#FF7A33 0%,#FF6214 55%,#E04E06 100%);
+ box-shadow:inset 0 1px 0 rgba(255,196,150,.7),inset 0 0 0 1px rgba(255,140,70,.35),inset 0 -1px 0 #A83A04,0 0 0 1px #7A2E06,0 4px 0 #6B2805,0 12px 28px -8px rgba(255,98,20,.62),0 0 22px -6px rgba(255,98,20,.35);
+ text-shadow:0 1px 0 rgba(110,36,0,.35)}
+.cta:hover{background:linear-gradient(180deg,#FF8745,#FF6E22 55%,#EA5710);
+ box-shadow:inset 0 1px 0 rgba(255,206,166,.8),inset 0 0 0 1px rgba(255,150,80,.45),inset 0 -1px 0 #A83A04,0 0 0 1px #7A2E06,0 4px 0 #6B2805,0 14px 32px -8px rgba(255,98,20,.75),0 0 26px -6px rgba(255,98,20,.45)}
+.cta:active{box-shadow:inset 0 1px 3px rgba(120,40,0,.45),0 0 0 1px #7A2E06,0 1px 0 #6B2805}
+
+/* wallet keycap: subtle warm rim on hover only */
+.wallet:hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.1),inset 0 -1px 0 rgba(0,0,0,.6),0 0 0 1px rgba(255,98,20,.45),0 3px 0 #07080A,0 5px 10px -2px rgba(0,0,0,.7),0 0 14px -4px rgba(255,98,20,.35)}
+
+/* active tab pill */
+.tabs button.on{color:#fff;background:linear-gradient(180deg,#3A2A22,#2A1E18);
+ box-shadow:inset 0 1px 0 rgba(255,170,110,.22),inset 0 0 0 1px rgba(255,98,20,.55),0 1px 2px rgba(0,0,0,.6),0 0 14px -4px rgba(255,98,20,.45)}
+.rock button.on{box-shadow:inset 0 1px 0 rgba(255,170,110,.18),inset 0 0 0 1px rgba(255,98,20,.45),0 1px 2px rgba(0,0,0,.6)}
+.rock button.on i{background:#FF6214;box-shadow:0 0 6px 1px rgba(255,98,20,.85)}
+
+/* active collateral key ($ETCHY etc.) */
+.rune.on,.appmain .rune.on{background:linear-gradient(180deg,#1A1310,#120E0C);
+ box-shadow:inset 0 3px 7px rgba(0,0,0,.75),inset 0 0 0 1px rgba(255,98,20,.55),0 0 0 1px rgba(255,98,20,.25),0 1px 0 rgba(255,255,255,.04),0 0 18px -6px rgba(255,98,20,.55)}
+.rune.on::after{background:#FF6214;box-shadow:0 0 10px 1px rgba(255,98,20,.8)}
+
+/* telemetry numbers */
+.inp input{color:#FF7A33;text-shadow:0 0 10px rgba(255,98,20,.4)}
+.inp input::placeholder{color:#7A4526}
+.opx b{color:#FF7A33;text-shadow:0 0 10px rgba(255,98,20,.45)}
+.opx{color:#C9753F}
+.ctlh .v em{color:#FF6A1A}
+.pts .n{color:#FF6A1A}
+.mtag i,.sfx i{background:#FF6214;box-shadow:0 0 8px 1px rgba(255,98,20,.8)}
+.badge.warn{background:rgba(255,98,20,.12);color:#FF6A1A;border-color:rgba(255,98,20,.35)}
+
+/* LTV fader track */
+.slider .fl{background:linear-gradient(90deg,#FF7A33,#FF6214 60%,#E04E06);box-shadow:0 0 10px rgba(255,98,20,.55)}
+.slider .cap::after{background:#FF6214;box-shadow:0 0 7px rgba(255,98,20,.9)}
+
+/* warm top-hairline sheen on primary cards */
+.piece{box-shadow:inset 0 1px 0 rgba(255,122,51,.42), inset 0 0 0 1px rgba(255,255,255,.05), inset 0 -1px 0 rgba(0,0,0,.85), 0 34px 70px -28px rgba(0,0,0,.95), 0 8px 18px -10px rgba(0,0,0,.7)}
+.card{box-shadow:inset 0 1px 0 rgba(255,122,51,.36), inset 0 0 0 1px rgba(255,255,255,.05), inset 0 -1px 0 rgba(0,0,0,.8), 0 24px 50px -28px rgba(0,0,0,.9)}
+.panel{box-shadow:inset 0 1px 0 rgba(255,122,51,.30), inset 0 0 0 1px rgba(255,255,255,.05), inset 0 -1px 0 rgba(0,0,0,.8), 0 24px 50px -28px rgba(0,0,0,.9)}
+
+/* svg-drawn accents (rate curve, flow diagram) */
+svg [stroke="#F97316"]{stroke:#FF6214}
+svg [fill="#F97316"]{fill:#FF6214}
+svg [fill="rgba(249,115,22,.18)"]{fill:rgba(255,98,20,.2)}
+svg [stroke^="rgba(249,115,22"]{stroke:rgba(255,98,20,.6)}
+svg stop[stop-color="#F97316"]{stop-color:#FF6214}
+
+::selection{background:rgba(255,98,20,.38)}
+tr:hover .act{color:#FF6A1A}

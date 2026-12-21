@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Letchy — Lending Desk</title>
+<meta name="description" content="Letchy — isolated lending for graduated Etchy Runes on Solana. Borrow WBTC or USDC against your Runes.">
+<link rel="canonical" href="https://letchy.fun/app">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Letchy"><meta property="og:url" content="https://letchy.fun/app">
+<meta property="og:title" content="Letchy — Lending Desk"><meta property="og:description" content="Letchy — isolated lending for graduated Etchy Runes on Solana. Borrow WBTC or USDC against your Runes.">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:url" content="https://letchy.fun/app">
+<meta property="og:image" content="https://letchy.fun/og.png">
+<meta name="twitter:image" content="https://letchy.fun/og.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<link rel="stylesheet" href="/hw.css">
+<link rel="stylesheet" href="/accent.css">
+<link rel="stylesheet" href="/ca.css">
+</head>
+<body data-page="app" class="app">
+<header class="nav"><div class="navin">
+  <a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="16.5" width="20" height="4" rx="1.3" fill="#F4F5F7"/><rect x="5.5" y="10.2" width="13" height="4" rx="1.3" fill="#F4F5F7"/><rect x="9" y="3.9" width="6" height="4" rx="1.3" fill="#F97316"/></svg><span>letchy</span></a>
+  <nav class="links"><a href="/">Home</a><a href="https://github.com/letchyfun/letchy-protocol" target="_blank" rel="noopener noreferrer">GitHub</a><a class="xlnk" href="https://x.com/letchyfun" target="_blank" rel="noopener noreferrer" aria-label="Letchy on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></nav>
+  <div class="navr"><button class="sfx" id="sfx" aria-pressed="true"><i></i>SFX</button><button class="wallet" id="wallet-btn">Connect your wallet</button></div>
+</div></header>
+
+<div class="cawrap"><button class="cabar" type="button" aria-label="Copy $LETCHY contract address" title="Copy contract address"><span class="tk">$LETCHY</span><span class="sep" aria-hidden="true"></span><span class="cl">CA</span><span class="cv"><span class="cf">71JSUUrr2MinrCmh9qdMSP5HH2BAL42U1t7kLTWvETCH</span><span class="cs">71JSUU&hellip;WvETCH</span></span><span class="cc" aria-hidden="true"><svg class="cp" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2.2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg><svg class="ck" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span></button></div>
+<main class="appmain">
+  <div class="runes" id="runes"></div>
+  <div class="appgrid">
+    <section class="card pane">
+      <div class="tabs" id="modes"><button data-m="borrow" class="on">Borrow</button><button data-m="supply">Supply</button><button data-m="repay">Repay</button></div>
+      <div id="pane"></div>
+    </section>
+    <div class="stack">
+      <section class="card">
+        <div class="ch2"><h3>Vault health</h3><span class="s" id="h-tk">$ETCHY</span></div>
+        <div class="hbig"><b id="h-hf">—</b><span id="h-word">Health factor</span></div>
+        <div class="leds" id="h-leds"></div>
+        <div class="rows">
+          <div class="row"><span>Spot Price</span><b><span id="p-px">—</span><small id="p-sats"></small></b></div>
+          <div class="row"><span>Liquidation Price</span><b id="p-liq">—</b></div>
+          <div class="row"><span>Max LTV / Liq. Threshold</span><b id="p-max">—</b></div>
+          <div class="row"><span>Borrow APR</span><b id="p-apr">—</b></div>
+          <div class="row"><span>Utilization</span><b id="p-util">—</b></div>
+          <div class="row"><span>Borrow Cap</span><b id="p-cap">—</b></div>
+        </div>
+      </section>
+      <section class="card chart">
+        <div class="ch2"><h3>Rate curve</h3><span class="s" id="rc-s">—</span></div>
+        <svg id="curve" viewBox="0 0 440 190"></svg>
+      </section>
+      <section class="card pos">
+        <div class="ch2"><h3>Positions</h3><span class="s" id="pos-count"></span></div>
+        <div id="pos"></div>
+      </section>
+    </div>
+  </div>
+</main>
+<footer class="foot footapp"><a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="16.5" width="20" height="4" rx="1.3" fill="#F4F5F7"/><rect x="5.5" y="10.2" width="13" height="4" rx="1.3" fill="#F4F5F7"/><rect x="9" y="3.9" width="6" height="4" rx="1.3" fill="#F97316"/></svg><span>letchy</span></a><span>Isolated Etchy Rune Lending</span><div class="footr"><a class="mail" href="mailto:dev@letchy.fun">dev@letchy.fun</a><a href="https://github.com/letchyfun/letchy-protocol" target="_blank" rel="noopener noreferrer">GitHub</a><a class="xlnk" href="https://x.com/letchyfun" target="_blank" rel="noopener noreferrer" aria-label="Letchy on X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a></div></footer>
+<div class="modal" id="modal"><div class="mbox" role="dialog" aria-label="Connect your wallet">
+ <h3>Connect your wallet</h3><div class="sub">Choose a Solana wallet to continue.</div>
+ <button class="mx" id="m-x" aria-label="Close">×</button>
+ <ul class="wl" id="wl"></ul>
+ <div class="mf">Letchy never takes custody of your keys. Every action is signed in your wallet.</div>
+</div></div>
+<div class="toast" id="toast"></div>
+<script src="/data.js"></script><script src="/sfx.js"></script><script src="/app.js"></script><script src="/ca.js"></script>
+</body></html>
